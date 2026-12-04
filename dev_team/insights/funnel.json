@@ -1,7 +1,7 @@
 {
  "latest": {
-  "t": "2026-12-04T07:56:45+00:00",
-  "registered_accounts": 8,
+  "t": "2026-12-04T20:51:34+00:00",
+  "registered_accounts": 9,
   "publishing_creators": 0,
   "activation_rule": ">=1 published non-sponsored non-pinned post, excluding platform-owned channels",
   "viewer": {
@@ -14,11 +14,11 @@
    "views_on_outside_creators": 0
   }
  },
- "snapshots": 152,
+ "snapshots": 153,
  "target_publishing_creators": 1000,
  "progress_pct": 0.0,
  "since_previous": {
-  "registered_accounts": 0,
+  "registered_accounts": 1,
   "publishing_creators": 0,
   "views": 0
  },
